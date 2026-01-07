@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+gitpython
+sentence-transformers
+faiss-cpu
+python-multipart
+langchain
+groq
+streamlit
+requests
+python-dotenv
